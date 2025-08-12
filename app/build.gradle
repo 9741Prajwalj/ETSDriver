@@ -67,7 +67,7 @@ dependencies {
     implementation 'com.google.android.gms:play-services-maps:19.0.0'
     implementation fileTree(dir: "libs", include:["*.jar"])
 
-    implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.23'
+    implementation 'pl.droidsonroids.gif:android-gif-drawable:1.2.24'
 
     implementation 'cn.jzvd:jiaozivideoplayer:7.7.0'
 
